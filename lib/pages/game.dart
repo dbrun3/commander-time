@@ -61,7 +61,7 @@ class _GameScreenState extends State<GameScreen> {
         if (!player.active) continue;
         if (player.time > Duration.zero) {
           player.time -= oneSec;
-        } else {
+        } else if (timerType != TimerType.roundResetStyle) {
           player.dead = true;
         }
       }
